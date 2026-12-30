@@ -1,8 +1,9 @@
 import { useEffect, useState } from 'react'
 import './Community.css'
+import { hestaDiscordInvite } from './community-links'
 
 const discord = {
-  href: 'https://discord.gg/sCFWb87SBY',
+  href: hestaDiscordInvite,
   guildId: '1193915594567843921',
   inviteApi: 'https://discord.com/api/v10/invites/sCFWb87SBY?with_counts=true',
 }

@@ -1,6 +1,6 @@
 # Roadmap globale de l'écosystème Hesta
 
-Cette roadmap synthétise les priorités des quatre applications indépendantes. Actualisation ciblée du **22 octobre 2026** : livraisons Carte Hesta validées par l'opérateur, dépôts officiels, liens et documentation. Les acquis détaillés des autres applications conservent les limites de leurs documents locaux ; aucun nouvel audit général ni contrôle de données privées n'est effectué ici.
+Cette roadmap synthétise les priorités du portail et des applications indépendantes. Actualisation ciblée du **30 décembre 2026** : candidat local HL-013-A (Hesta Legends) ; les statuts des autres applications conservent les preuves et limites du 22 octobre 2026.
 
 Le [relevé du 12 octobre](docs/ECOSYSTEM-AUDIT-2026-10.md) reste une photographie historique, antérieure à la sécurisation de Carte Hesta ; il ne décrit pas l'exploitation actuelle.
 
@@ -25,6 +25,16 @@ Une case cochée clôt uniquement le périmètre qu'elle nomme. Elle ne certifie
 | [Carte Hesta](https://cartehesta.dannytech.fr/) | Carte, lieux, chronologie, planning et administration sécurisés ; [dépôt officiel public](https://github.com/Daneisra/Carte-Hesta). | Site en production, CI Linux et Deploy manuel protégés opérationnels. Mécanisme systemd installé ; véritable redémarrage encore à observer. |
 | [Hesta Codex](https://codexhesta.dannytech.fr/) | Connaissances, édition, provenance et relations ; futur référentiel canonique du lore après qualification. | Socle livré, publication explicite selon les permissions ; intégration Carte/chronologie non réalisée. |
 | [Système PA](https://pahesta.dannytech.fr/) | Règles d'armure, calculs et personnalisations locales indépendants. | Version stable 1.0.0 publiée ; évolutions locales conservées. |
+| Hesta Legends | Jeu communautaire de collection, Forge, échanges, aventures et donjons sur Discord. | Bêta.28 privée de référence ; quatrième carte et page `/legends/` développées localement. Approbation visuelle et publication en attente. |
+
+### HL-013-A — Intégration Hesta Legends
+
+- [x] Quatrième carte et page dédiée avec entrée HTML statique indépendante.
+- [x] Guide de démarrage et présentation des fonctionnalités disponibles en beta.28.
+- [ ] Approbation visuelle et vérification de l'URL publique après déploiement autorisé.
+- [ ] Publication coordonnée du lien Discord après disponibilité de la page.
+
+Le périmètre couvre uniquement la présentation publique. Les collections, le catalogue, les visuels privés et les données de jeu restent dans le projet Legends. Les aperçus de cartes sont des motifs CSS provisoires originaux. Les trois applications historiques et la communauté restent accessibles comme auparavant.
 
 ### Terminé — sécurisation et exploitation de Carte Hesta
 
@@ -43,6 +53,7 @@ Les travaux de cette mission transverse sont des PR non fusionnées, sans déplo
 - **Carte Hesta** : exploration spatiale, lieux, chronologie et logistique des sessions ; bugs suivis dans ses propres Issues.
 - **Système PA** : armures, matériaux, builds et calculs.
 - **Hesta Codex** : connaissance durable, provenance et relations éditoriales.
+- **Hesta Legends** : jeu de collection et aventures sur Discord, présentation publique statique via le Hub.
 - Les imports et analyses de sessions alimentent des **propositions à valider**, jamais directement le canon.
 
 Principe directeur : **un univers, plusieurs outils, une connaissance reliée**.
@@ -54,6 +65,7 @@ Hesta Hub statique
   +-- Carte Hesta : HTML/JS + API Node + JSON
   +-- Hesta Codex : React + API Express/Prisma + PostgreSQL
   +-- Système PA  : React + données/stockage local
+  +-- Hesta Legends : présentation statique /legends/ (candidat local), jeu sur Discord
 ```
 
 Aucune API ni base commune n'est imposée aux quatre applications. La cible historique « Hesta API / connaissance reliée » reste une perspective de contrats de lecture du Codex et d'import contrôlé. Carte Hesta ne consomme pas encore cette API ; Système PA demeure indépendant. Les liens du portail ne créent aucune dépendance technique.
@@ -336,6 +348,8 @@ Les [contradictions historiques](docs/ECOSYSTEM-AUDIT-2026-10.md#contradictions-
 Règles de gouvernance éditoriale conservées : le Codex ne remplace pas les applications spécialisées ; toute information importante conserve sa provenance ; les imports/IA restent des propositions ; le serveur filtre les contenus privés ; les migrations sont progressives avec rollback/fallback ; les UUID restent stables et les renommages ne cassent pas les relations.
 
 ## Dernière synchronisation
+
+**30 décembre 2026 — HL-013-A.** Candidat local sur la base Hub `dd2e1f34445b42963091314af44bddb7b5bae9ff`. La présentation a été rédigée d'après les fonctionnalités de Hesta Legends beta.28. Aucune fusion, livraison ou modification de production effectuée dans cette passe.
 
 **22 octobre 2026.** Corrections ciblées des liens, textes et statuts dans les quatre dépôts officiels. Branches distinctes et PR sans fusion ; aucun workflow, secret, contenu privé ou service de production modifié.
 

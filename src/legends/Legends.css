@@ -1,0 +1,232 @@
+.legends-page {
+  --ink: #10151d;
+  --panel: #1c2632;
+  --parchment: #f3e9d4;
+  --muted: #bec4c9;
+  --gold: #d9b56d;
+  --bronze: #8e6a2c;
+  color: var(--parchment);
+  background: radial-gradient(ellipse at 68% 12%, #30271f 0, transparent 38%), var(--ink);
+  line-height: 1.65;
+}
+
+.legends-wrap { width: min(100% - 48px, 1120px); margin-inline: auto; }
+.legends-page a { color: inherit; }
+.legends-page a:focus-visible { outline: 3px solid #f7e2a6; outline-offset: 5px; }
+.legends-page h1, .legends-page h2, .legends-page h3, .legends-page h4 {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-weight: 400;
+  line-height: 1.15;
+  margin: 0;
+}
+.legends-page p { margin: 0; color: var(--muted); }
+.legends-page code {
+  color: #f2d89e;
+  font-family: ui-monospace, Consolas, monospace;
+  font-size: .86rem;
+  overflow-wrap: anywhere;
+}
+.legends-skip {
+  position: fixed;
+  top: 10px;
+  left: 10px;
+  z-index: 4;
+  transform: translateY(-160%);
+  background: var(--ink);
+  padding: 12px;
+}
+.legends-skip:focus { transform: none; }
+.legends-header {
+  min-height: 82px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px 24px;
+  border-bottom: 1px solid #6c57383f;
+}
+.legends-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 700;
+  letter-spacing: .19em;
+  text-decoration: none;
+}
+.legends-brand span {
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  border: 1px solid var(--bronze);
+  border-radius: 50%;
+  color: var(--gold);
+  letter-spacing: 0;
+}
+.legends-header nav { display: flex; flex-wrap: wrap; gap: 10px 24px; }
+.legends-header nav a, .legends-back, .legends-footer a { font-size: .875rem; text-decoration: none; }
+.legends-header nav a:hover, .legends-back:hover, .legends-footer a:hover { text-decoration: underline; }
+.legends-page .legends-back { color: var(--gold); }
+.legends-hero {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr .95fr;
+  align-items: center;
+  gap: clamp(24px, 5vw, 64px);
+  min-height: 565px;
+  padding: clamp(46px, 7vw, 90px) 0;
+  border-bottom: 1px solid #8e6a2c66;
+}
+.legends-hero .legends-kicker { color: var(--gold); font-size: .9rem; font-weight: 600; }
+.legends-hero h1 {
+  margin: 14px 0 24px;
+  font-size: clamp(64px, 8.7vw, 126px);
+  letter-spacing: -.055em;
+  line-height: .87;
+  color: var(--parchment);
+}
+.legends-hero .legends-lead { color: var(--parchment); font-family: Georgia, serif; font-size: clamp(22px, 2.4vw, 30px); line-height: 1.35; margin-bottom: 16px; }
+.legends-hero__copy > p { max-width: 53ch; }
+.legends-actions { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 30px; }
+.legends-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 48px;
+  border: 1px solid var(--bronze);
+  padding: 11px 20px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: .93rem;
+  font-weight: 700;
+}
+.legends-button:hover { background: #d9b56d22; border-color: var(--gold); }
+.legends-page .legends-button--primary { background: var(--gold); color: #19160e; border-color: var(--gold); }
+.legends-page .legends-button--primary:hover { background: #f7e2a6; }
+.legends-hero .legends-version { margin-top: 18px; font-size: .82rem; }
+.legends-hero__art { margin: 0; min-width: 0; text-align: center; }
+.legends-card-fan {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 360px;
+  aspect-ratio: 1.3;
+}
+.legends-card-fan::before {
+  position: absolute;
+  inset: 3% 7%;
+  z-index: -1;
+  border: 1px solid #d9b56d35;
+  border-radius: 50%;
+  background: radial-gradient(circle, #d9b56d24, transparent 68%);
+  content: '';
+}
+.card-motif {
+  --edge: #aa976f;
+  --shine: #a38b6050;
+  position: relative;
+  display: grid;
+  width: 100%;
+  aspect-ratio: 2 / 3;
+  padding: 7px;
+  border: 1px solid var(--edge);
+  border-radius: 11px;
+  background: repeating-linear-gradient(45deg, transparent 0 14px, #d9b56d08 14px 15px), radial-gradient(ellipse, var(--shine), transparent 70%), #18212a;
+  box-shadow: inset 0 0 0 3px #10151d, 0 10px 25px #0005;
+}
+.card-motif--holographic { --edge: #a4cdc9; --shine: #7e9acb85; background: repeating-linear-gradient(45deg, transparent 0 12px, #dce1f010 12px 13px), linear-gradient(135deg, #342c4a, #265657 50%, #563849); }
+.card-motif--prestige { --edge: #e2bd76; --shine: #e6b65b68; background-color: #3b2b18; }
+.card-motif--ultimate { --edge: #f7e2a6; --shine: #e6b65b75; background: repeating-linear-gradient(45deg, transparent 0 14px, #f7e2a611 14px 15px), linear-gradient(135deg, #624525, #254a51 48%, #67425d 70%, #332619); }
+.card-motif__frame {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-evenly;
+  border: 1px solid var(--edge);
+  border-radius: 7px;
+  color: var(--edge);
+  overflow: hidden;
+}
+.card-motif__crown { font-size: clamp(14px, 2vw, 24px); }
+.card-motif__seal {
+  display: grid;
+  place-items: center;
+  width: 56%;
+  aspect-ratio: 1;
+  border: 1px solid var(--edge);
+  transform: rotate(45deg);
+  box-shadow: 0 0 0 5px #10151d60, 0 0 0 6px var(--edge);
+}
+.card-motif__seal span { transform: rotate(-45deg); font-family: Georgia, serif; font-size: clamp(29px, 5vw, 61px); line-height: 1; }
+.card-motif__foot { font-family: Georgia, serif; font-size: clamp(9px, 1.1vw, 13px); letter-spacing: .12em; }
+.legends-card-fan .card-motif { position: absolute; width: 42%; max-width: 205px; }
+.legends-card-fan .card-motif:first-child { transform: translateX(-58%) rotate(-18deg); }
+.legends-card-fan .card-motif:nth-child(2) { z-index: 2; transform: translateY(-5%); }
+.legends-card-fan .card-motif:last-child { transform: translateX(58%) rotate(18deg); }
+.legends-hero__art figcaption, .legends-page .legends-note { color: var(--muted); font-size: .82rem; margin-top: 20px; }
+.legends-section { padding: clamp(48px, 7vw, 90px) 0; border-bottom: 1px solid #8e6a2c55; scroll-margin-top: 18px; }
+.legends-section-heading { display: grid; grid-template-columns: 1fr .75fr; align-items: end; gap: 14px 48px; margin-bottom: 32px; }
+.legends-section h2 { font-size: clamp(30px, 4vw, 48px); letter-spacing: -.025em; }
+.legends-section h3 { font-size: 25px; }
+.legends-families, .legends-features { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.legends-families article { padding: 28px; border: 1px solid #8e6a2c66; background: linear-gradient(135deg, #252b2f, #171d25); border-radius: 6px; }
+.family-symbol { font-size: 30px; color: var(--gold); display: block; margin-bottom: 12px; }
+.legends-families p, .legends-features p, .legends-journey p { margin: 9px 0 14px; }
+.legends-rarities { display: flex; align-items: center; gap: 20px 36px; flex-wrap: wrap; margin: 32px 0 40px; }
+.legends-rarities ul { list-style: none; display: flex; flex-wrap: wrap; gap: 12px 28px; padding: 0; margin: 0; font-weight: 600; }
+.legends-rarities li { display: flex; gap: 8px; align-items: center; }
+.rarity-rare { color: #6db7f0; }
+.rarity-epic { color: #c59af5; }
+.rarity-mythic { color: #e6b65b; }
+.legends-editions { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; margin-top: 22px; }
+.legends-editions article { min-width: 0; padding: 16px; background: #1c263266; border-radius: 6px; border: 1px solid #8e6a2c36; }
+.legends-editions .card-motif { max-width: 142px; margin: 0 auto 18px; }
+.legends-editions h4 { font-size: 22px; margin-bottom: 7px; }
+.legends-editions p { font-size: .88rem; }
+.legends-features article { display: flex; gap: 18px; padding: 24px 12px 24px 0; border-top: 1px solid #8e6a2c55; }
+.feature-symbol { color: var(--gold); font-size: 28px; width: 44px; flex: 0 0 44px; text-align: center; }
+.legends-journey { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+.legends-journey li { padding: 24px; border: 1px solid #8e6a2c66; background: linear-gradient(160deg, #322719, #1a2028 70%); border-radius: 6px; }
+.legends-journey li > span { display: block; color: var(--gold); font-family: Georgia, serif; font-size: 36px; margin-bottom: 12px; }
+.legends-guide { display: grid; grid-template-columns: .8fr 1.2fr; gap: 44px; align-items: start; }
+.legends-guide > div > p { margin: 18px 0 24px; }
+.legends-guide ol { display: grid; gap: 0; margin: 0; padding-left: 1.6rem; }
+.legends-guide li { padding: 14px 0 14px 8px; border-top: 1px solid #8e6a2c55; }
+.legends-guide li::marker { color: var(--gold); font-weight: 700; }
+.legends-guide li > code { display: block; font-size: 1rem; font-weight: 700; }
+.legends-guide li span { color: var(--muted); }
+.legends-updates { list-style: none; padding: 0; margin: 0; }
+.legends-updates li { display: grid; grid-template-columns: 130px 1fr; gap: 14px 28px; padding: 18px 0; border-top: 1px solid #8e6a2c55; }
+.update-version { color: var(--gold); font-size: .9rem; font-weight: 700; }
+.legends-updates h3 { font-size: 22px; margin-bottom: 6px; }
+.legends-footer { padding-block: 28px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px 22px; }
+.legends-footer p { font-size: .86rem; }
+
+@media (max-width: 860px) {
+  .legends-header { padding-block: 15px; }
+  .legends-hero { grid-template-columns: 1fr; gap: 16px; }
+  .legends-hero__art { max-width: 520px; width: 100%; margin-inline: auto; }
+  .legends-card-fan { min-height: 0; }
+  .legends-section-heading, .legends-guide { grid-template-columns: 1fr; gap: 18px; }
+  .legends-editions { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 560px) {
+  .legends-wrap { width: calc(100% - 32px); }
+  .legends-header nav { order: 1; width: 100%; justify-content: space-between; }
+  .legends-header { gap: 12px; }
+  .legends-hero h1 { font-size: clamp(60px, 17vw, 92px); }
+  .legends-hero { padding-top: 38px; }
+  .legends-families, .legends-features, .legends-journey { grid-template-columns: 1fr; }
+  .legends-editions { gap: 10px; }
+  .legends-editions article { padding: 12px; }
+  .legends-editions h4 { font-size: 19px; overflow-wrap: anywhere; }
+  .legends-updates li { grid-template-columns: 1fr; gap: 4px; }
+  .legends-actions > a { flex: 1 1 100%; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}

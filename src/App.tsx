@@ -11,7 +11,7 @@ type Application = {
   href: string
   action: string
   monogram: string
-  accent: 'azure' | 'violet'
+  accent: 'azure' | 'violet' | 'bronze'
 }
 
 // Add another entry here to give a future Hesta application its own card.
@@ -54,6 +54,18 @@ const applications: readonly Application[] = [
     monogram: 'HC',
     accent: 'azure',
   },
+  {
+    id: 'hesta-legends',
+    category: 'Collectionner et partir à l’aventure',
+    name: 'Hesta Legends',
+    description:
+      'Un jeu de collection de cartes communautaire consacré aux personnages, aventures et souvenirs du Monde d’Hesta.',
+    features: ['Collection & Forge', 'Échanges', 'Aventures & donjons'],
+    href: '/legends/',
+    action: 'Découvrir Hesta Legends',
+    monogram: 'HL',
+    accent: 'bronze',
+  },
 ]
 
 function ApplicationCard({ application, index }: { application: Application; index: number }) {
@@ -86,7 +98,7 @@ function ApplicationCard({ application, index }: { application: Application; ind
 
         <a className="application-card__action" href={application.href}>
           {application.action}
-          <span aria-hidden="true">↗</span>
+          <span aria-hidden="true">{application.href.startsWith('/') ? '→' : '↗'}</span>
         </a>
       </div>
     </article>
