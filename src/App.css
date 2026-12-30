@@ -318,7 +318,7 @@
 
 .applications__grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 22px;
 }
 
@@ -355,6 +355,33 @@
   --card-accent: #b8a2ff;
   --card-border: rgba(160, 133, 239, 0.32);
   --card-glow: rgba(107, 73, 171, 0.26);
+}
+
+.application-card--bronze {
+  --card-accent: #e6c58d;
+  --card-border: rgba(217, 181, 109, 0.45);
+  --card-glow: rgba(152, 100, 44, 0.28);
+  background:
+    radial-gradient(circle at 83% 14%, var(--card-glow), transparent 43%),
+    linear-gradient(150deg, #29251f, #10151d 75%);
+}
+
+.application-card--bronze .application-card__art {
+  border-radius: 18px;
+  width: 150px;
+  aspect-ratio: 2 / 3;
+  right: 12px;
+  top: -34px;
+  transform: rotate(17deg);
+}
+
+.application-card--bronze .application-card__orbit {
+  inset: 9px;
+  border-radius: 12px;
+}
+
+.application-card--bronze .application-card__topline {
+  letter-spacing: 0.1em;
 }
 
 .application-card__art {
@@ -521,6 +548,10 @@
 }
 
 @media (max-width: 780px) {
+  .applications__grid {
+    grid-template-columns: 1fr;
+  }
+
   .section-heading {
     align-items: flex-start;
     flex-direction: column;

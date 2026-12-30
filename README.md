@@ -13,7 +13,7 @@
 
 Portail central public de l'univers Hesta, disponible sur [hesta.dannytech.fr](https://hesta.dannytech.fr/). Il présente les applications indépendantes de l'écosystème et oriente vers la communauté. Le portail est statique : aucun backend ni compte n'est nécessaire.
 
-Les trois applications sont accessibles depuis le portail, dans le même onglet. Chacune conserve son fonctionnement et ses permissions. Les contenus importés dans Hesta Codex sont principalement au statut « proposé » et réservés à l'administration MJ ; leur publication reste soumise à validation et à leurs permissions.
+Le candidat HL-013-A présente quatre applications accessibles depuis le portail, dans le même onglet. Chacune conserve son fonctionnement et ses permissions. Les contenus importés dans Hesta Codex sont principalement au statut « proposé » et réservés à l'administration MJ ; leur publication reste soumise à validation et à leurs permissions. Hesta Legends dispose d'une présentation statique à `/legends/`, compilée dans `dist/legends/index.html`. Le jeu reste accessible sur Discord. La mise en ligne de cette page attend l'approbation du propriétaire.
 
 ## Stack
 
@@ -23,7 +23,7 @@ Les trois applications sont accessibles depuis le portail, dans le même onglet.
 ## Développement
 
 ```bash
-npm install
+npm ci
 npm run dev
 npm run lint
 npm run build
@@ -38,7 +38,7 @@ Le workflow [GitHub Actions](.github/workflows/deploy.yml) se lance automatiquem
 
 ## Ajouter une application
 
-Ajoutez un objet au tableau `applications` dans `src/App.tsx`. Chaque objet fournit un identifiant, une catégorie, le nom, une courte description, les fonctions principales, l'URL, le libellé du bouton, un monogramme et une couleur d'accent existante (`azure` ou `violet`). Une note d'accès facultative (`accessNote`) permet de préciser les restrictions de contenu. Le composant `ApplicationCard` et la grille responsive affichent automatiquement la nouvelle entrée, sans mise en page propre à un nombre fixe d'applications.
+Ajoutez un objet au tableau `applications` dans `src/App.tsx`. Chaque objet fournit un identifiant, une catégorie, le nom, une courte description, les fonctions principales, l'URL, le libellé du bouton, un monogramme et une couleur d'accent existante (`azure`, `violet` ou `bronze`). Une note d'accès facultative (`accessNote`) permet de préciser les restrictions de contenu. Le composant `ApplicationCard` et la grille responsive affichent automatiquement la nouvelle entrée.
 
 Les liens vers Carte Hesta, Système PA et Hesta Codex sont des URL publiques directes. Le Hub centralise la communauté, l’accès au [Discord Hesta](https://discord.com/invite/a67SVZtZXk) et le support général via ses [Issues existantes](https://github.com/Daneisra/Hesta-Hub/issues). L’invitation générale a été confirmée par le responsable du projet. Les bugs propres à Carte Hesta utilisent [ses modèles de signalement](https://github.com/Daneisra/Carte-Hesta/issues/new/choose).
 
@@ -61,3 +61,4 @@ La sécurisation de Carte Hesta, son dépôt public, sa remise en production, sa
 | Carte Hesta | Carte interactive, lieux, chronologie, planning et administration | [cartehesta.dannytech.fr](https://cartehesta.dannytech.fr/) |
 | Système PA | Armures, règles et calculs | [pahesta.dannytech.fr](https://pahesta.dannytech.fr/) |
 | Hesta Codex | Encyclopédie, lore, relations éditoriales et provenance | [codexhesta.dannytech.fr](https://codexhesta.dannytech.fr/) |
+| Hesta Legends | Collection de cartes communautaire et aventures sur Discord | `/legends/` (candidat local) |
